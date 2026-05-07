@@ -1,1 +1,0 @@
-# heartopia_guide
